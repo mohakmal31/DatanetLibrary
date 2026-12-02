@@ -1,0 +1,21 @@
+{
+  "DisplayName": "Launch DataNet",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_DataNetURL",
+      "DisplayName": "in_DataNetURL",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "https://va.imagenetllc.net/Users/Account/LogOn?ReturnUrl=%2fData%2fBrowse%2fShow",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}
